@@ -59,12 +59,12 @@
 <div style="background: var(--ink-0); min-height:100vh; font-family: var(--font-ui);">
 
   <header data-hdr="1" data-noprint="1" style="position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; min-height: 64px; padding: 10px 24px; background: var(--chrome-bg); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--border-subtle);">
-    <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; font: 600 20px/1 var(--font-ui); letter-spacing: -0.04em; color:var(--color-text-primary); flex: 0 0 auto;">
+    <a href="/" style="display: inline-flex; align-items: center; gap: 10px; font: 600 20px/1 var(--font-ui); letter-spacing: -0.04em; color:var(--color-text-primary); flex: 0 0 auto;">
       <img src="logo/knot-plum.png" alt="" style="height:36px;width:auto;flex:0 0 auto;"><span style="font:600 20px/1 Montserrat,var(--font-sans);letter-spacing:-0.01em;color:var(--color-text-primary);">Sarthi Labs</span>
     </a>
 
     <nav data-nav="1" style="display: flex; align-items: center; gap: 2px; flex: 1 1 auto; justify-content: center; flex-wrap: wrap; padding: 4px; border-radius: 999px;">
-      <a href="index.html" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">{{ t.navHome }}</a>
+      <a href="/" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">{{ t.navHome }}</a>
       <span onMouseEnter="{{ hoverIn }}" onMouseLeave="{{ hoverOut }}" style="position: relative; display: inline-flex;">
         <button type="button" onClick="{{ toggleFlyout }}" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; border: 0; cursor: pointer; background: {{ flyoutBg }}; font: 500 14px/1 var(--font-ui); letter-spacing: -0.011em; color: {{ flyoutFg }};">
           {{ t.products }}
@@ -89,13 +89,13 @@
       </span>
       <a href="drawing-check.html" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">Assistant</a>
       <a href="udcpr-assistant.html" target="_blank" rel="noopener" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">{{ t.navLearn }}</a>
-      <a href="index.html#contact" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">{{ t.navContact }}</a>
+      <a href="/#contact" style="padding: 8px 14px; border-radius: 999px; background: transparent; font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="background: var(--ink-4); color:var(--color-text-primary);">{{ t.navContact }}</a>
     </nav>
 
     <div style="display: flex; align-items: center; gap: 14px; flex: 0 0 auto;">
-      <a data-login="1" href="index.html#contact" style="font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="color:var(--color-text-primary);">Login</a>
+      <a data-login="1" href="/#contact" style="font: 400 14px/1 var(--font-ui); letter-spacing: -0.011em; color: var(--grey-4);" style-hover="color:var(--color-text-primary);">Login</a>
       <span style="--cta: var(--color-primary);" style-hover="--cta: var(--color-primary-hover);">
-        <x-import component-from-global-scope="SpaceXAIDesignSystem_f8c95e.Button" size="md" href="index.html#contact" dc-props="{{ ctaProps }}" hint-size="auto,40px">{{ t.navBookCall }}</x-import>
+        <x-import component-from-global-scope="SpaceXAIDesignSystem_f8c95e.Button" size="md" href="/#contact" dc-props="{{ ctaProps }}" hint-size="auto,40px">{{ t.navBookCall }}</x-import>
       </span>
     </div>
   </header>

@@ -6,3 +6,8 @@
 window.SARTHI_ENGINE_ENDPOINT = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)
   ? ''
   : 'https://sarthi-cad-engine.onrender.com';
+
+/* Show the plain domain, never /index.html, in the address bar. */
+if (/\/index\.html$/.test(location.pathname) && window.history && history.replaceState) {
+  history.replaceState(history.state, '', location.pathname.replace(/index\.html$/, '') + location.search + location.hash);
+}

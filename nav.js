@@ -77,11 +77,15 @@
   });
 
   // Mark the current destination.
-  var here = location.pathname.split('/').pop() || 'index.html';
+  function pageName(p) {
+    p = (p || '').split('?')[0].split('/').pop();
+    return p === '' || p === 'index.html' ? '/' : p;
+  }
+  var here = pageName(location.pathname);
   var hash = location.hash;
   header.querySelectorAll('a[href]').forEach(function (a) {
     var href = a.getAttribute('href');
-    var page = href.split('#')[0], frag = href.indexOf('#') >= 0 ? '#' + href.split('#')[1] : '';
+    var page = pageName(href.split('#')[0]), frag = href.indexOf('#') >= 0 ? '#' + href.split('#')[1] : '';
     if (page === here && (!frag || frag === hash) && !a.classList.contains('sh-cta') && !a.classList.contains('sh-logo')) {
       a.setAttribute('aria-current', 'page');
     }

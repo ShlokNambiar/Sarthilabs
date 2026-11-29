@@ -90,9 +90,9 @@
 <body>
 
 <header class="hdr">
-  <a class="brand" href="index.html"><img src="logo/knot-plum.png" alt=""><span>Sarthi Labs</span></a>
+  <a class="brand" href="/"><img src="logo/knot-plum.png" alt=""><span>Sarthi Labs</span></a>
   <nav aria-label="Main">
-    <a href="index.html">Home</a>
+    <a href="/">Home</a>
     <a href="urban-sanction-desk.dc.html">Urban Sanction Desk</a>
     <a href="drawing-check.html">Assistant</a>
     <a href="udcpr-assistant.html" aria-current="page">Learn</a>
@@ -253,7 +253,7 @@ async function ask(text) {
       await new Promise(r => setTimeout(r, 700));
       body.innerHTML = '';
       paragraphs(body, PREVIEW_REPLY);
-      addLinks(body, [['Open a case', 'urban-sanction-desk.dc.html'], ['Book a call', 'index.html#contact']]);
+      addLinks(body, [['Open a case', 'urban-sanction-desk.dc.html'], ['Book a call', '/#contact']]);
       chatLog.push({ role: 'assistant', content: PREVIEW_REPLY });
     } else {
       const res = await fetch(ASSISTANT_ENDPOINT, {
